@@ -15,7 +15,6 @@ The OSI model consists of seven layers, and each layer performs a specific funct
 ## 2. Seven Layers of the OSI Model
 
 | Layer | Name | Main Function |
-|---|---|---|
 | 7 | Application | Provides network services to applications |
 | 6 | Presentation | Data formatting, encryption and compression |
 | 5 | Session | Establishes and manages communication sessions |
