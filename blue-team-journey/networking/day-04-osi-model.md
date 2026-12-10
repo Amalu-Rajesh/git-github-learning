@@ -114,4 +114,4 @@ ss -tuln
 
 Today I learned the seven layers of the OSI model, their functions, encapsulation, decapsulation and their importance in cybersecurity.
 
-**Status:** Completed / In Progress
+**Status**:Completed 
