@@ -1,4 +1,3 @@
-
 # Day 08 - Wireless Networking and Wi-Fi Security
 
 ## 1. What is Wireless Networking?
