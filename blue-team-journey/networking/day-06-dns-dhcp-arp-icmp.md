@@ -289,4 +289,4 @@ These protocols are important for understanding network communication and identi
 
 **Learning Progress:** Day 6 Completed  
 **Category:** Cybersecurity – Networking Fundamentals  
-**Next Topic:** Day 7 – Network Traffic Analysis and Wireshark Basics
+**Next Topic:** Day 7 – Network Traffic Analysis and Wireshark Basicst
