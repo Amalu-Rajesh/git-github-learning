@@ -74,4 +74,5 @@ Only scan systems and networks that you own or have explicit permission to asses
 - https://tryhackme.com/
 
 ## Learning Outcome
+
 Developed a basic understanding of Nmap, its scanning capabilities, common commands, and its importance in network security and reconnaissance.
